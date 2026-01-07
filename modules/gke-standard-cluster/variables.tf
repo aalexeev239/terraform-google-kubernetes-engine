@@ -17,11 +17,11 @@
 
 variable "name" {
   type        = string
-  description = "The name of the cluster (required)"
+  description = "123The name of the cluster (required)"
 }
 
 variable "description" {
-  description = "Description of the cluster."
+  description = "123Description of the cluster.123"
   type        = string
   default     = null
 }

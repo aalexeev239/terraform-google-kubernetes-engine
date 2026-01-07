@@ -35,7 +35,7 @@ resource "google_container_cluster" "main" {
   enable_tpu                = var.enable_tpu
   enable_legacy_abac        = var.enable_legacy_abac
   enable_shielded_nodes     = var.enable_shielded_nodes
-  initial_node_count        = var.initial_node_count
+  initial_node_count        = 5
   min_master_version        = var.min_master_version
   logging_service           = var.logging_service
   monitoring_service        = var.monitoring_service
