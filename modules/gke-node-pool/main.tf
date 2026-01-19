@@ -274,6 +274,7 @@ resource "google_container_node_pool" "main" {
       enable_private_nodes = network_config.value.enable_private_nodes
       pod_ipv4_cidr_block  = network_config.value.pod_ipv4_cidr_block
       pod_range            = network_config.value.pod_range
+      subnetwork           = network_config.value.subnetwork
 
       dynamic "additional_node_network_configs" {
         for_each = coalesce(network_config.value.additional_node_network_configs, [])

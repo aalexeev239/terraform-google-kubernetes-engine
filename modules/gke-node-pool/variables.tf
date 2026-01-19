@@ -239,6 +239,7 @@ variable "network_config" {
     enable_private_nodes = optional(bool)
     pod_ipv4_cidr_block  = optional(string)
     pod_range            = optional(string)
+    subnetwork           = optional(string)
     additional_node_network_configs = optional(list(object({
       network    = string
       subnetwork = string
